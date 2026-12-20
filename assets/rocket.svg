@@ -4,12 +4,12 @@
 <circle cx="770" cy="78" r="42" fill="#c084fc"/><ellipse cx="770" cy="82" rx="78" ry="17" fill="none" stroke="#f0abfc" stroke-width="8" transform="rotate(-14 770 82)"/>
 <circle cx="105" cy="70" r="27" fill="#f8fafc"/><circle cx="94" cy="62" r="6" fill="#cbd5e1"/><circle cx="116" cy="80" r="8" fill="#cbd5e1"/>
 <g stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"><line x1="0" y1="0" x2="-70" y2="28"><animateTransform attributeName="transform" type="translate" values="260 30;620 130" dur="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="3.6s" repeatCount="indefinite"/></line></g>
-<g transform="translate(450 150) rotate(24)"><animateTransform attributeName="transform" type="translate" values="450 158;450 138;450 158" dur="2.6s" repeatCount="indefinite" additive="sum"/>
+<g><animateTransform attributeName="transform" type="translate" values="450 158;450 138;450 158" dur="2.6s" repeatCount="indefinite"/><g transform="rotate(24)">
 <path d="M0 -92 C34 -52 40 -8 34 48 L-34 48 C-40 -8 -34 -52 0 -92Z" fill="#f8fafc"/>
 <path d="M-34 22 C-62 48 -66 78 -58 92 L-30 62Z" fill="#ef4444"/><path d="M34 22 C62 48 66 78 58 92 L30 62Z" fill="#ef4444"/>
 <circle cx="0" cy="-28" r="17" fill="#38bdf8" stroke="#64748b" stroke-width="5"/>
 <rect x="-34" y="42" width="68" height="14" rx="6" fill="#f59e0b"/>
 <path d="M-17 58 Q0 118 17 58 Q0 76 -17 58Z" fill="#fb923c"><animate attributeName="d" values="M-17 58 Q0 118 17 58 Q0 76 -17 58Z;M-14 58 Q0 142 14 58 Q0 82 -14 58Z;M-17 58 Q0 118 17 58 Q0 76 -17 58Z" dur=".34s" repeatCount="indefinite"/></path>
-<path d="M-8 58 Q0 94 8 58 Q0 70 -8 58Z" fill="#fde047"/></g>
+<path d="M-8 58 Q0 94 8 58 Q0 70 -8 58Z" fill="#fde047"/></g></g>
 <text x="450" y="282" text-anchor="middle" font-family="Verdana,sans-serif" font-size="19" font-weight="bold" fill="#e9d5ff">🚀 Direction : les étoiles !</text>
 </svg>
