@@ -1,18 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-label="Barres de progression animées">
-<rect width="900" height="310" rx="18" fill="#0f172a"/>
-<text x="450" y="38" text-anchor="middle" font-family="Verdana,sans-serif" font-size="24" font-weight="bold" fill="#f8fafc">⚡ Niveaux de super-pouvoirs ⚡</text><text x="60" y="80" font-family="Verdana,sans-serif" font-size="17" fill="#e2e8f0">Créativité</text>
-<rect x="300" y="62" width="500" height="24" rx="12" fill="#1e293b"/>
-<rect x="300" y="62" height="24" rx="12" fill="#ec4899"><animate attributeName="width" values="0;480;480" keyTimes="0;.45;1" dur="4.5s" begin="0.00s" repeatCount="indefinite"/></rect>
-<text x="820" y="80" font-family="Verdana,sans-serif" font-size="16" font-weight="bold" fill="#ec4899">96%</text><text x="60" y="126" font-family="Verdana,sans-serif" font-size="17" fill="#e2e8f0">Curiosité</text>
-<rect x="300" y="108" width="500" height="24" rx="12" fill="#1e293b"/>
-<rect x="300" y="108" height="24" rx="12" fill="#8b5cf6"><animate attributeName="width" values="0;460;460" keyTimes="0;.45;1" dur="4.5s" begin="0.25s" repeatCount="indefinite"/></rect>
-<text x="820" y="126" font-family="Verdana,sans-serif" font-size="16" font-weight="bold" fill="#8b5cf6">92%</text><text x="60" y="172" font-family="Verdana,sans-serif" font-size="17" fill="#e2e8f0">Persévérance</text>
-<rect x="300" y="154" width="500" height="24" rx="12" fill="#1e293b"/>
-<rect x="300" y="154" height="24" rx="12" fill="#22c55e"><animate attributeName="width" values="0;490;490" keyTimes="0;.45;1" dur="4.5s" begin="0.50s" repeatCount="indefinite"/></rect>
-<text x="820" y="172" font-family="Verdana,sans-serif" font-size="16" font-weight="bold" fill="#22c55e">98%</text><text x="60" y="218" font-family="Verdana,sans-serif" font-size="17" fill="#e2e8f0">Fun</text>
-<rect x="300" y="200" width="500" height="24" rx="12" fill="#1e293b"/>
-<rect x="300" y="200" height="24" rx="12" fill="#f59e0b"><animate attributeName="width" values="0;500;500" keyTimes="0;.45;1" dur="4.5s" begin="0.75s" repeatCount="indefinite"/></rect>
-<text x="820" y="218" font-family="Verdana,sans-serif" font-size="16" font-weight="bold" fill="#f59e0b">100%</text><text x="60" y="264" font-family="Verdana,sans-serif" font-size="17" fill="#e2e8f0">Café / chocolat chaud</text>
-<rect x="300" y="246" width="500" height="24" rx="12" fill="#1e293b"/>
-<rect x="300" y="246" height="24" rx="12" fill="#06b6d4"><animate attributeName="width" values="0;420;420" keyTimes="0;.45;1" dur="4.5s" begin="1.00s" repeatCount="indefinite"/></rect>
-<text x="820" y="264" font-family="Verdana,sans-serif" font-size="16" font-weight="bold" fill="#06b6d4">84%</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 322" width="900" height="322" role="img" aria-label="Super-pouvoirs">
+<defs><linearGradient id="b0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ec4899"/><stop offset="1" stop-color="#f9a8d4"/></linearGradient><linearGradient id="b1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient><linearGradient id="b2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#86efac"/></linearGradient><linearGradient id="b3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#fcd34d"/></linearGradient><linearGradient id="b4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#67e8f9"/></linearGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16213c"/><stop offset="1" stop-color="#0b1120"/></linearGradient></defs>
+<rect width="900" height="322" rx="20" fill="url(#panel)"/>
+<rect x="14" y="14" width="872" height="294" rx="16" fill="none" stroke="#475569" opacity=".6"/>
+<text x="450" y="42" text-anchor="middle" font-family="Verdana,Geneva,sans-serif" font-size="25" font-weight="bold" fill="#f8fafc">⚡ Niveaux de super-pouvoirs ⚡</text><text x="56" y="83" font-family="Verdana,Geneva,sans-serif" font-size="17" fill="#e2e8f0">🎨 Créativité</text>
+<rect x="296" y="64" width="504" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+<rect x="296" y="64" height="26" rx="13" fill="url(#b0)"><animate attributeName="width" values="0;484;484" keyTimes="0;.45;1" dur="4.5s" begin="0.00s" repeatCount="indefinite"/></rect>
+<rect x="296" y="67" height="8" rx="4" fill="#fff" opacity=".35"><animate attributeName="width" values="0;484;484" keyTimes="0;.45;1" dur="4.5s" begin="0.00s" repeatCount="indefinite"/></rect>
+<text x="818" y="83" font-family="Verdana,Geneva,sans-serif" font-size="16" font-weight="bold" fill="#f9a8d4">96%</text><text x="56" y="131" font-family="Verdana,Geneva,sans-serif" font-size="17" fill="#e2e8f0">🔭 Curiosité</text>
+<rect x="296" y="112" width="504" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+<rect x="296" y="112" height="26" rx="13" fill="url(#b1)"><animate attributeName="width" values="0;464;464" keyTimes="0;.45;1" dur="4.5s" begin="0.25s" repeatCount="indefinite"/></rect>
+<rect x="296" y="115" height="8" rx="4" fill="#fff" opacity=".35"><animate attributeName="width" values="0;464;464" keyTimes="0;.45;1" dur="4.5s" begin="0.25s" repeatCount="indefinite"/></rect>
+<text x="818" y="131" font-family="Verdana,Geneva,sans-serif" font-size="16" font-weight="bold" fill="#c4b5fd">92%</text><text x="56" y="179" font-family="Verdana,Geneva,sans-serif" font-size="17" fill="#e2e8f0">💪 Persévérance</text>
+<rect x="296" y="160" width="504" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+<rect x="296" y="160" height="26" rx="13" fill="url(#b2)"><animate attributeName="width" values="0;494;494" keyTimes="0;.45;1" dur="4.5s" begin="0.50s" repeatCount="indefinite"/></rect>
+<rect x="296" y="163" height="8" rx="4" fill="#fff" opacity=".35"><animate attributeName="width" values="0;494;494" keyTimes="0;.45;1" dur="4.5s" begin="0.50s" repeatCount="indefinite"/></rect>
+<text x="818" y="179" font-family="Verdana,Geneva,sans-serif" font-size="16" font-weight="bold" fill="#86efac">98%</text><text x="56" y="227" font-family="Verdana,Geneva,sans-serif" font-size="17" fill="#e2e8f0">🎉 Fun</text>
+<rect x="296" y="208" width="504" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+<rect x="296" y="208" height="26" rx="13" fill="url(#b3)"><animate attributeName="width" values="0;504;504" keyTimes="0;.45;1" dur="4.5s" begin="0.75s" repeatCount="indefinite"/></rect>
+<rect x="296" y="211" height="8" rx="4" fill="#fff" opacity=".35"><animate attributeName="width" values="0;504;504" keyTimes="0;.45;1" dur="4.5s" begin="0.75s" repeatCount="indefinite"/></rect>
+<text x="818" y="227" font-family="Verdana,Geneva,sans-serif" font-size="16" font-weight="bold" fill="#fcd34d">100%</text><text x="56" y="275" font-family="Verdana,Geneva,sans-serif" font-size="17" fill="#e2e8f0">☕ Chocolat chaud</text>
+<rect x="296" y="256" width="504" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+<rect x="296" y="256" height="26" rx="13" fill="url(#b4)"><animate attributeName="width" values="0;423;423" keyTimes="0;.45;1" dur="4.5s" begin="1.00s" repeatCount="indefinite"/></rect>
+<rect x="296" y="259" height="8" rx="4" fill="#fff" opacity=".35"><animate attributeName="width" values="0;423;423" keyTimes="0;.45;1" dur="4.5s" begin="1.00s" repeatCount="indefinite"/></rect>
+<text x="818" y="275" font-family="Verdana,Geneva,sans-serif" font-size="16" font-weight="bold" fill="#67e8f9">84%</text></svg>
