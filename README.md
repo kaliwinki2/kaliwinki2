@@ -96,7 +96,6 @@
 <img src="https://github-readme-stats.vercel.app/api?username=kaliwinki2&show_icons=true&theme=radical&hide_border=true" alt="Statistiques GitHub" />
 <img src="https://streak-stats.demolab.com?user=kaliwinki2&theme=radical&hide_border=true" alt="Série de contributions" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaliwinki2&layout=compact&theme=radical&hide_border=true" alt="Langages les plus utilisés" />
 
 </div>
 
@@ -114,7 +113,7 @@ flowchart LR
     C -->|Pas encore| E[🔧 On ajuste]
     E --> B
     D --> F[🚀 On partage]
-    F --> G[🌟 On recommence<br/>avec une idée encore plus folle]
+    F --> G[🌟 Idée plus folle]
     G --> A
 ```
 
